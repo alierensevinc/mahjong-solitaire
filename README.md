@@ -1,18 +1,32 @@
-# Mahjong Solitaire: Tile Match — Website
+# Mahjong Solitaire - Tile Match
 
-Official static website and legal pages for **Mahjong Solitaire: Tile Match** (iOS).
+![Mahjong Solitaire](assets/icon.png)
 
-## Structure
+> **A modern take on classic Mahjong Solitaire: authentic 3D tiles, four handcrafted layouts, timed and relaxed modes.**
 
-- `index.html` — Landing page featuring the iOS showcase, 4 layouts, features, interactive screenshot gallery, and support section.
-- `styles.css` — Shared responsive dark-slate design system.
-- `privacy-policy.html` — Privacy Policy (including local storage & Google AdMob / iOS ATT details).
-- `terms-and-conditions.html` — Terms and Conditions.
-- `app-ads.txt` — AdMob authorized seller verification file.
-- `favicon.ico`, `site.webmanifest`, `assets/` — Multi-size favicons, Apple Touch Icon, 512px app icon, and iPhone screenshots (`1.PNG`–`5.PNG`).
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6755725715)
 
-## Support
+## Key Features
 
-- **Email:** sevinc.aeren@gmail.com
-- **Privacy Policy:** [privacy-policy.html](privacy-policy.html)
-- **Terms & Conditions:** [terms-and-conditions.html](terms-and-conditions.html)
+- **Authentic 3D tiles**: Classic jade-backed ivory tiles with Dots, Bamboo, Characters, Winds and Dragons, plus Animals, Food and Space themes.
+- **Timed & Relaxed modes**: Beat the clock for 5x combo multipliers and 3-star ratings, or toggle Relaxed Mode for calm, untimed matching.
+- **Tactile audio & haptics**: Crisp tile clicks, warm match chimes and subtle haptic taps that mix cleanly with your music.
+- **Smart hints & undo**: A gentle hint pulses after 10 seconds of inactivity, or tap Hint, Undo and Shuffle from the bottom dock.
+- **Zero-deadlock shuffle**: If no playable pairs remain, the board reshuffles active tiles into a guaranteed solvable state.
+- **Instant auto-save**: Close the app mid-game and continue later with your exact score and mode.
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screen-1.png" alt="Main menu with layouts and Relaxed Mode toggle" width="23%">
+  <img src="assets/screen-2.png" alt="Pyramid layout in play" width="23%">
+  <img src="assets/screen-3.png" alt="Castle layout in play" width="23%">
+  <img src="assets/screen-4.png" alt="Turtle layout in play" width="23%">
+</p>
+
+## Legal & Support
+
+- [Landing Page](index.html)
+- [Privacy Policy](privacy-policy.html)
+- [Terms & Conditions](terms-and-conditions.html)
+- **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)

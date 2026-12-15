@@ -1,317 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahjong Solitaire: Tile Match — Classic 3D Mahjong for iOS</title>
-  <meta name="description" content="Relax your mind and sharpen your strategy with Mahjong Solitaire: Tile Match on iOS. 3D jade-backed ivory tiles, 4 handcrafted layouts, Timed &amp; Relaxed modes, and tactile sound effects." />
-  <meta name="theme-color" content="#0F172A" />
-  <meta name="apple-itunes-app" content="app-id=6755725715" />
-
-  <!-- Open Graph / Social -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mahjong Solitaire: Tile Match — Classic 3D Mahjong for iOS" />
-  <meta property="og:description" content="4 handcrafted solvable layouts, authentic 3D ivory Mahjong tiles, Timed &amp; Relaxed modes, tactile audio, and instant auto-save." />
-  <meta property="og:image" content="https://alierensevinc.github.io/MahjongSolitaire/assets/icon.png" />
-  <meta name="twitter:card" content="summary" />
-
-  <!-- Favicons & Icons -->
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-
-  <!-- Font & Styles -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="canonical" href="https://alierensevinc.github.io/MahjongSolitaire/">
-  <meta property="og:url" content="https://alierensevinc.github.io/MahjongSolitaire/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahjong Solitaire - Tile Match for iPhone</title>
+    <meta name="description" content="Match authentic 3D ivory tiles across four handcrafted layouts. Chase combos against the clock or unwind in untimed Relaxed Mode.">
+    <meta name="theme-color" content="#0F172A">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <link rel="canonical" href="https://alierensevinc.github.io/MahjongSolitaire/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mahjong Solitaire - Tile Match for iPhone">
+    <meta property="og:description" content="Match authentic 3D ivory tiles across four handcrafted layouts. Chase combos against the clock or unwind in untimed Relaxed Mode.">
+    <meta property="og:image" content="https://alierensevinc.github.io/MahjongSolitaire/assets/icon.png">
+    <meta property="og:url" content="https://alierensevinc.github.io/MahjongSolitaire/">
+    <meta name="twitter:card" content="summary">
+    <meta name="apple-itunes-app" content="app-id=6755725715">
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="./">
-        <img class="brand-icon" src="assets/icon.png" alt="Mahjong Solitaire: Tile Match icon" width="38" height="38" />
-        <span>Mahjong Solitaire</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#layouts">Layouts</a>
-        <a href="#features">Features</a>
-        <a href="#gallery">Screenshots</a>
-        <a href="#support">Support</a>
-      </nav>
-      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/us/app/mahjong-solitaire-tile-match/id6755725715" target="_blank" rel="noopener noreferrer">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94.99-3.08-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.87-1.01 2.98 1.07.08 2.17-.54 2.84-1.35z"/>
-        </svg>
-        iOS App
-      </a>
-    </div>
-  </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero" id="download">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">iOS • Version 1.2</div>
-          <h1>Relax Your Mind.<br /><span>Master Every Layer.</span></h1>
-          <p class="hero-lead">
-            A modern take on classic Mahjong Solitaire crafted for iPhone. Match authentic 3D ivory tiles across 4 handcrafted layouts — chase 5x combos against the clock or unwind in untimed Relaxed Mode.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://apps.apple.com/us/app/mahjong-solitaire-tile-match/id6755725715" target="_blank" rel="noopener noreferrer">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94.99-3.08-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.87-1.01 2.98 1.07.08 2.17-.54 2.84-1.35z"/>
-              </svg>
-              Download on the App Store
-            </a>
-            <a class="btn btn-secondary" href="#gallery">View Screenshots</a>
-          </div>
-          <div class="hero-pills">
-            <span class="pill">4 Handcrafted Layouts</span>
-            <span class="pill">4 Visual Themes</span>
-            <span class="pill">Timed &amp; Relaxed Mode</span>
-            <span class="pill">Auto-Save</span>
-          </div>
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Mahjong Solitaire</a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#features">Features</a>
+                <a href="#screenshots">Screenshots</a>
+                <a class="btn" href="https://apps.apple.com/app/id6755725715">Download</a>
+            </nav>
         </div>
+    </header>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-glow"></div>
-          <div class="phone-frame phone-back">
-            <img src="assets/1.PNG" alt="" width="214" height="464" />
-          </div>
-          <div class="phone-frame phone-front">
-            <img src="assets/5.PNG" alt="Mahjong Solitaire Butterfly gameplay on iPhone" width="248" height="538" />
-          </div>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">Classic tile matching for iPhone</span>
+                    <h1>Relax your mind. <span>Master every layer.</span></h1>
+                    <p class="lead">A modern take on classic Mahjong Solitaire crafted for iPhone. Match authentic 3D ivory tiles across 4 handcrafted layouts, chase 5x combos against the clock or unwind in untimed Relaxed Mode.</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="https://apps.apple.com/app/id6755725715">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="Download on the App Store" width="162" height="54">
+                        </a>
+                        <div class="store-meta">
+                            <span>4 layouts</span>
+                            <span>Timed &amp; Relaxed</span>
+                            <span>Auto-save</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/screen-2.png" alt=""></div>
+                    <div class="phone front"><img src="assets/screen-1.png" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Designed for focus and flow</h2>
+                    <p>From 3D tile bevels to crisp audio feedback, every detail is tuned for effortless play.</p>
+                </div>
+
+                <div class="features">
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div>
+                        <h3>Authentic 3D tiles</h3>
+                        <p>Classic jade-backed ivory tiles with Dots, Bamboo, Characters, Winds and Dragons, plus Animals, Food and Space themes.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                        <h3>Timed &amp; Relaxed modes</h3>
+                        <p>Beat the clock for 5x combo multipliers and 3-star ratings, or toggle Relaxed Mode for calm, untimed matching.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+                        <h3>Tactile audio &amp; haptics</h3>
+                        <p>Crisp tile clicks, warm match chimes and subtle haptic taps that mix cleanly with your music.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+                        <h3>Smart hints &amp; undo</h3>
+                        <p>A gentle hint pulses after 10 seconds of inactivity, or tap Hint, Undo and Shuffle from the bottom dock.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                        <h3>Zero-deadlock shuffle</h3>
+                        <p>If no playable pairs remain, the board reshuffles active tiles into a guaranteed solvable state.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+                        <h3>Instant auto-save</h3>
+                        <p>Close the app mid-game and continue later with your exact score and mode.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="screenshots" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Inside the game</h2>
+                    <p>Four handcrafted boards, every deal verified solvable.</p>
+                </div>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <div class="phone"><img src="assets/screen-1.png" alt="Main menu with layouts and Relaxed Mode toggle" loading="lazy"></div>
+                    <figcaption>Main menu<small>Pick a layout</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-2.png" alt="Pyramid layout in play" loading="lazy"></div>
+                    <figcaption>Pyramid<small>Easy, 56 tiles</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-3.png" alt="Castle layout in play" loading="lazy"></div>
+                    <figcaption>Castle<small>Easy, 32 tiles</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-4.png" alt="Turtle layout in play" loading="lazy"></div>
+                    <figcaption>Turtle<small>Medium, 38 tiles</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-5.png" alt="Butterfly layout in play" loading="lazy"></div>
+                    <figcaption>Butterfly<small>Hard, 48 tiles</small></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="Mahjong Solitaire app icon">
+                    <h2>Your next calm game is one tap away</h2>
+                    <p>Download Mahjong Solitaire for free on iPhone.</p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6755725715">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store" width="162" height="54">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Mahjong Solitaire</a>
+            <nav aria-label="Footer">
+                <a href="https://apps.apple.com/app/id6755725715">App Store</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="mailto:sevinc.aeren@gmail.com">Contact</a>
+            </nav>
+            <span>&copy; 2026 Ali Eren Sevinç</span>
         </div>
-      </div>
-    </section>
+    </footer>
 
-    <!-- Layouts -->
-    <section class="section" id="layouts">
-      <div class="container">
-        <div class="section-header">
-          <h2>Four Handcrafted Boards</h2>
-          <p>Every deal is verified solvable with zero vertical deadlocks — play timed for stars or switch on Relaxed Mode anytime.</p>
-        </div>
-
-        <div class="layouts-grid">
-          <article class="layout-card easy">
-            <div class="layout-badge easy" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3L2 20h20L12 3z" />
-                <path d="M12 3v17" />
-              </svg>
-            </div>
-            <h3>Pyramid</h3>
-            <div class="layout-meta">Easy • 5 min • 56 Tiles</div>
-            <p>Four clean ascending tiers — ideal for warming up and chaining fast combos.</p>
-          </article>
-
-          <article class="layout-card easy">
-            <div class="layout-badge easy" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 20h14M6 20V9h12v11M6 9V5h3v2h2V5h2v2h2V5h3v4" />
-              </svg>
-            </div>
-            <h3>Castle</h3>
-            <div class="layout-meta">Easy • 5 min • 32 Tiles</div>
-            <p>Compact corner towers surrounding a stacked keep for crisp, tactical sessions.</p>
-          </article>
-
-          <article class="layout-card medium">
-            <div class="layout-badge medium" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <ellipse cx="12" cy="13" rx="7" ry="5" />
-                <circle cx="12" cy="5.5" r="2" />
-                <path d="M6 10L4 8M18 10l2-2M6 16l-2 2M18 16l2 2" />
-              </svg>
-            </div>
-            <h3>Turtle</h3>
-            <div class="layout-meta">Medium • 4 min • 38 Tiles</div>
-            <p>The timeless classic silhouette balancing open edges with a layered central shell.</p>
-          </article>
-
-          <article class="layout-card hard">
-            <div class="layout-badge hard" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 5v14M12 9C9 5 4 5 4 9.5S8 14 12 13M12 9c3-4 8-4 8 .5S16 14 12 13M12 14c-3 1-6 3-5 5.5S11 19 12 16M12 14c3 1 6 3 5 5.5S13 19 12 16" />
-              </svg>
-            </div>
-            <h3>Butterfly</h3>
-            <div class="layout-meta">Hard • 4 min • 48 Tiles</div>
-            <p>Symmetric stacked wings that demand sharp planning to unlock deeper layers.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Features -->
-    <section class="section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <h2>Designed for Focus &amp; Flow</h2>
-          <p>Every detail — from 3D tile bevels to crisp audio feedback — is tuned for effortless play.</p>
-        </div>
-
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="4" y="3" width="14" height="17" rx="3" />
-                <path d="M8 7h6M8 11h6M8 15h4M18 7h1a2 2 0 012 2v10a3 3 0 01-3 3H9" />
-              </svg>
-            </div>
-            <h3>Authentic 3D Mahjong Tiles</h3>
-            <p>Classic jade-backed ivory tiles with Dots, Bamboo, Characters, Winds, and Dragons — plus Animals, Food, and Space themes.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z" />
-              </svg>
-            </div>
-            <h3>Timed &amp; Relaxed Modes</h3>
-            <p>Beat the clock for 5x combo multipliers and 3-star ratings, or toggle Relaxed Mode for calm, untimed tile matching.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
-              </svg>
-            </div>
-            <h3>Tactile Audio &amp; Haptics</h3>
-            <p>Crisp ivory tile clicks, warm match chimes, and subtle haptic taps that mix cleanly with your music and toggle anytime in Settings.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.74V17h8v-2.26A7 7 0 0012 2z" />
-              </svg>
-            </div>
-            <h3>Smart Idle Hints &amp; Undo</h3>
-            <p>Stuck on a move? A gentle hint pulses after 10 seconds of inactivity, or tap Hint, Undo, and Shuffle from the bottom dock.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
-              </svg>
-            </div>
-            <h3>Zero-Deadlock Auto-Shuffle</h3>
-            <p>If no playable pairs remain, the board automatically detects it and reshuffles active tiles into a guaranteed solvable state.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z" />
-                <path d="M17 21v-8H7v8M7 3v5h8" />
-              </svg>
-            </div>
-            <h3>Instant Auto-Save</h3>
-            <p>Close the app mid-game without losing a single tile. Tap Continue Game when you return to resume with your exact score and mode.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Screenshots -->
-    <section class="section" id="gallery">
-      <div class="container">
-        <div class="section-header">
-          <h2>Inside the Game</h2>
-          <p>Tap any screenshot to view it full size.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="shot-card" data-full="assets/1.PNG" data-caption="Main Menu &amp; Relaxed Mode">
-            <img src="assets/1.PNG" alt="Mahjong Solitaire Main Menu" loading="lazy" />
-            <figcaption>Main Menu</figcaption>
-          </figure>
-          <figure class="shot-card" data-full="assets/2.PNG" data-caption="Pyramid Layout — Classic Tiles">
-            <img src="assets/2.PNG" alt="Pyramid Layout Gameplay" loading="lazy" />
-            <figcaption>Pyramid</figcaption>
-          </figure>
-          <figure class="shot-card" data-full="assets/3.PNG" data-caption="Castle Layout — 3D Towers">
-            <img src="assets/3.PNG" alt="Castle Layout Gameplay" loading="lazy" />
-            <figcaption>Castle</figcaption>
-          </figure>
-          <figure class="shot-card" data-full="assets/4.PNG" data-caption="Turtle Layout — Untimed Relaxed Mode">
-            <img src="assets/4.PNG" alt="Turtle Layout Untimed Mode" loading="lazy" />
-            <figcaption>Turtle • Untimed</figcaption>
-          </figure>
-          <figure class="shot-card" data-full="assets/5.PNG" data-caption="Butterfly Layout — Hard">
-            <img src="assets/5.PNG" alt="Butterfly Layout Gameplay" loading="lazy" />
-            <figcaption>Butterfly</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Support CTA -->
-    <section class="section" id="support">
-      <div class="container">
-        <div class="cta-box">
-          <div>
-            <h2>Questions or Feedback?</h2>
-            <p>Have a feature idea or ran into an issue? Send us a message anytime — we read every email.</p>
-          </div>
-          <a class="btn btn-primary" href="mailto:sevinc.aeren@gmail.com?subject=Mahjong%20Solitaire%20Support">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="4" width="20" height="16" rx="2" />
-              <path d="M22 6l-10 7L2 6" />
-            </svg>
-            Contact Support
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>&copy; 2026 Mahjong Solitaire: Tile Match. All rights reserved.</span>
-      <div class="footer-links">
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-        <a href="mailto:sevinc.aeren@gmail.com">Support</a>
-      </div>
-    </div>
-  </footer>
-
-  <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
-    <div class="lightbox-inner">
-      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
-      <img id="lightboxImg" src="" alt="" />
-    </div>
-  </dialog>
-
-  <script>
-    const dialog = document.getElementById("lightbox");
-    const img = document.getElementById("lightboxImg");
-    const closeBtn = document.getElementById("lightboxClose");
-
-    document.querySelectorAll(".shot-card").forEach((card) => {
-      card.addEventListener("click", () => {
-        img.src = card.dataset.full;
-        img.alt = card.dataset.caption || "Screenshot";
-        dialog.showModal();
-      });
-    });
-
-    closeBtn.addEventListener("click", () => dialog.close());
-    dialog.addEventListener("click", (e) => {
-      if (e.target === dialog) dialog.close();
-    });
-  </script>
 </body>
+
 </html>
